@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/profile-banner.gif" width="100%" alt="Malik Asasa Animated Banner">
+</p>
+ 
  Hi, I'm Malik Asasa 👋
 
  AI/ML Engineer | Python Developer | Computer Vision
